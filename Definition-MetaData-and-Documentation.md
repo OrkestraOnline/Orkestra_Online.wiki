@@ -19,7 +19,7 @@ It is always crucial to know who updated a definition. That helps improve reliab
 Key Workds can be associated to a definition by it's creator/ administrator in order to reference it. Key Words allow definition sorting as well as searching.
 To edit the Key Words, you must be an administrator of the Workspace that contains the definition. All you have to do is:
 1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
-![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfosteps.png?)
 2. Edit the Key Words
 ![editkeywords](https://datashapes.files.wordpress.com/2020/05/editkeywords.png?)
 3. Press ![updateMeta](https://datashapes.files.wordpress.com/2020/05/updatemeta.png?)
@@ -28,7 +28,7 @@ To edit the Key Words, you must be an administrator of the Workspace that contai
 A definition name is not always enough to understand exactlyy what a definition does. That is why Orkestra Online lets you also associate a description to a definition. That description will appear on the Properties Pannel to let the users better understand the effect/ requirements of a definition. The description also appears on the tooltip of **Online QuickAccesses**. 
 To edit the Description, you must be an administrator of the Workspace that contains the definition. All you have to do is:
 1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
-![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfosteps.png?)
 2. Edit the Description
 ![editDesc](https://datashapes.files.wordpress.com/2020/05/editdesc.png?)
 3. Press ![updateMeta](https://datashapes.files.wordpress.com/2020/05/updatemeta.png?)
@@ -40,7 +40,7 @@ Key Workds and Descriptions are great. But most of the times a picture or a vide
 ### Associate a Documentation File to a definition
 In order to associate a Documentation to a definition, you must:
 1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
-![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfosteps.png?)
 2. Click ![addDocu](https://datashapes.files.wordpress.com/2020/05/adddoc.png?)
 3. Browse to your Documentation File and confirm
 ![browseDoc](https://datashapes.files.wordpress.com/2020/05/browsedoc.png?)
@@ -57,7 +57,7 @@ In order to Update a Documentation File, all you have to do is upload the update
 ### Deleting a Documentation File
 In order to deletea Documentation associated to a definition, you must:
 1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
-![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfosteps.png?)
 2. Select the file in the list and click ![delDoc](https://datashapes.files.wordpress.com/2020/05/deldoc.png?)
 
 ## Automated Graph and Background SnapShots
