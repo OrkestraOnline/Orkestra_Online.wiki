@@ -16,8 +16,10 @@ The Orkestra Online platform **automatically keeps track of file versions**. The
 It is always crucial to know who updated a definition. That helps improve reliability and accountability. Knowing who last updated a definition decreases the time spent looking on informations about that update as it points you at the most appropriate person te talk to. **This information is automatically associated with the definitions at each update** and is also displayed on the Properties Pannel. 
 
 ### Key Words
+Key Workds can be associated to a definition by it's creator/ administrator in order to reference it. Key Words allow definition sorting as well as searching.
 
 ### Description
+A definition name is not always enough to understand exactlyy what a definition does. That is why Orkestra Online lets you also associate a description to a definition. That description will appear on the Properties Pannel to let the users better understand the effect/ requirements of a definition. The description also appears on the tooltip of **Online QuickAccesses**. 
 
 ## Associate Documentation to a Definitions
 ### Associate a Documentation file to a definitions
