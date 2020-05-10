@@ -3,6 +3,9 @@ One of the most powerful things in Orkestra Online is how it makes **documenting
 [![FileMeta](https://datashapes.files.wordpress.com/2020/05/meta-and-doc.gif?)](https://datashapes.files.wordpress.com/2020/05/meta-and-doc.gif?)
 
 ## Definitions Metadata
+### Version
+### Last update
+### Last updated by
 ### Key Words
 ### Description
 
