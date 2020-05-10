@@ -8,7 +8,6 @@
   ### [Definition MetaData and Documentation](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Definition-MetaData-and-Documentation)
   ### [Versioning](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Versioning)
   ### [Analytics](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Analytics)
-  ### Playlists
   ### Account Settings
 
 ***
@@ -21,10 +20,10 @@
   ### Online QuickAccesses
   ### PlayLists
   ### Syncing a Package Folder
-  ### Uploading Definitions
+  ### [Uploading Definitions](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Upload-Definitions)
   ### Definition MetaData and Documentation
-  ### Versionning
-  ### Analytics
+  ### [Versionning](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Versioning)
+  ### [Analytics](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Analytics)
   ### Account Settings
 
 ***
@@ -37,7 +36,6 @@
   ### OrkestraGit
   ### Definition MetaData and Documentation
   ### Versionning
-  ### Syncing a Package Folder
 
 ***
 
