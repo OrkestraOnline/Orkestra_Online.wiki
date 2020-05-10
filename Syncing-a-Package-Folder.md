@@ -2,6 +2,6 @@ Orkestra Online lets you set the packages you want (and their version) for each 
 
 Here is how:
 
-[## Syncing Packages with a Hub.](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/What-is-a-Hub%3F#package-settings)
+## [Syncing Packages with a Hub.](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/What-is-a-Hub%3F#package-settings)
 
-[## Syncing Packages with a Workspace.](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/What-is-a-Workspace#package-settings)
+## [Syncing Packages with a Workspace.](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/What-is-a-Workspace#package-settings)
