@@ -15,11 +15,17 @@ The Local Player Tab of the Orkestra Revit Addin is more convenient to use that 
 Here is how you can set up your local Workspaces:
 
 ### Adding a Local Workspace
+* **Through the Settings Window**
+* **Right Click action**
 ### Removing a Local Workspace
+* **Through the Settings Window**
+* **Right Click action**
 ### Rearranging Local Quick Accesses
 
 ## Setting Local QuickAccesses
 ### Adding a Local QuickAccess
+* **Through the Settings Window**
+* **Right Click action**
 ### Removing a Local QuickAccess
 ### Rearranging Local QuickAccesses
 ### Customizing Local QuickAccesses
