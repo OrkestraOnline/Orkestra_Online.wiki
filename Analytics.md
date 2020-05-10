@@ -48,6 +48,7 @@ You can also export the charts as PNG by doing the following:
 2. Check the charts you wish to export as PNG:
 
 ![chartSelection](https://datashapes.files.wordpress.com/2020/05/chartselection.png?)
+
 3. Select a destination folder and press **"Export"**:
 
 ![destinationFolder](https://datashapes.files.wordpress.com/2020/05/exportsteps.png?)
