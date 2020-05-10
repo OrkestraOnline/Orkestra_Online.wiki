@@ -19,7 +19,7 @@
   ### [Orkestra Online Player Tab](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Online-Player-Tab)
   ### Online QuickAccesses
   ### PlayLists
-  ### Syncing a Package Folder
+  ### [Syncing a Package Folder](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Syncing-a-Package-Folder)
   ### [Uploading Definitions](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Upload-Definitions)
   ### Definition MetaData and Documentation
   ### [Versionning](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Versioning)
