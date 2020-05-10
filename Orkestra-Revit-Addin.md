@@ -6,7 +6,9 @@ The Orkestra Revit Addin is a fully integrated version of Orkestra right inside 
 [![revitAddin](https://datashapes.files.wordpress.com/2020/05/revitaddin-2.png?)](https://datashapes.files.wordpress.com/2020/05/revitaddin-2.png?)
 
 By default, the Orkestra Tab on your Revit Ribbon contains three PushButtons:
+
 ![pushButtons](https://datashapes.files.wordpress.com/2020/05/pushbuttons.png?)
+
 
 * The **Borwser** button opens the Orkestra Dockable Pane that contains all the functionalities.
 * The **Wiki** button will take you to this wiki.
