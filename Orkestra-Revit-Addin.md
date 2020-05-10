@@ -3,4 +3,4 @@ The Orkestra Revit Addin is a fully integrated version of Orkestra right inside 
 * **Setting up the Package environment for every definition played through Orkestra**
 * Creating Quick Access buttons and deploy them to all your users
 
-[![revitAddin](https://datashapes.files.wordpress.com/2020/05/revitaddin.png?)](https://datashapes.files.wordpress.com/2020/05/revitaddin.png?)
+[![revitAddin](https://datashapes.files.wordpress.com/2020/05/revitaddin-2.png?)](https://datashapes.files.wordpress.com/2020/05/revitaddin-2.png?)
