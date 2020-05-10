@@ -18,16 +18,20 @@ It is always crucial to know who updated a definition. That helps improve reliab
 ### Key Words
 Key Workds can be associated to a definition by it's creator/ administrator in order to reference it. Key Words allow definition sorting as well as searching.
 To edit the Key Words, you must be an administrator of the Workspace that contains the definition. All you have to do is:
-1. Right Click on the definition and click 
+1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
 2. Edit the Key Words
-3. Press
+![editkeywords](https://datashapes.files.wordpress.com/2020/05/editkeywords.png?)
+3. Press ![updateMeta](https://datashapes.files.wordpress.com/2020/05/updatemeta.png?)
 
 ### Description
 A definition name is not always enough to understand exactlyy what a definition does. That is why Orkestra Online lets you also associate a description to a definition. That description will appear on the Properties Pannel to let the users better understand the effect/ requirements of a definition. The description also appears on the tooltip of **Online QuickAccesses**. 
 To edit the Description, you must be an administrator of the Workspace that contains the definition. All you have to do is:
-1. Right Click on the definition and click 
+1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
 2. Edit the Description
-3. Press
+![editDesc](https://datashapes.files.wordpress.com/2020/05/editdesc.png?)
+3. Press ![updateMeta](https://datashapes.files.wordpress.com/2020/05/updatemeta.png?)
 
 ## Associate Documentation to a Definitions
 Key Workds and Descriptions are great. But most of the times a picture or a video speaks a thousand words. Thats why you can also associate Documentation Files of all kinds to the definitions. They are very easilly reachable through the Properties Pannel as clickable hyperlinks. Clicking on a file in the list will download and open it:
@@ -35,10 +39,13 @@ Key Workds and Descriptions are great. But most of the times a picture or a vide
 
 ### Associate a Documentation File to a definition
 In order to associate a Documentation to a definition, you must:
-1. Right Click on the definition and click 
-2. Click
+1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+2. Click ![addDocu](https://datashapes.files.wordpress.com/2020/05/adddoc.png?)
 3. Browse to your Documentation File and confirm
+![browseDoc](https://datashapes.files.wordpress.com/2020/05/browsedoc.png?)
 4. The Documentation File will appear on the list with the name of the person who uploaded it and the date of the latest update.
+![uploaded](https://datashapes.files.wordpress.com/2020/05/uploadeddoc.png?)
 ```diff
 -Note that Documentation File have a size limit of 5mb, and there is a total of 25mb of Documentation Files per definition-
 ```
@@ -49,9 +56,11 @@ In order to Update a Documentation File, all you have to do is upload the update
 
 ### Deleting a Documentation File
 In order to deletea Documentation associated to a definition, you must:
-1. Right Click on the definition and click 
-2. Select the file in the list and click
+1. Right Click on the definition and click ![info](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+![infosteps](https://datashapes.files.wordpress.com/2020/05/fileinfo.png?)
+2. Select the file in the list and click ![delDoc](https://datashapes.files.wordpress.com/2020/05/deldoc.png?)
 
 ## Automated Graph and Background SnapShots
 When uploaded through the [Orkestra Online Dynamo View Extension](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Dynamo-View-Extension-:-Uploading-Definitions), definitions can have automatically generated snapshots of the graph and the background geometry associated to them. 
 When those snapshots are available, they can be visualized (if you're an admin of the Workspace containing the definition) from the Properties Pannel : 
+[![snaps](https://datashapes.files.wordpress.com/2020/05/snaps.gif?)](https://datashapes.files.wordpress.com/2020/05/snaps.gif?)
