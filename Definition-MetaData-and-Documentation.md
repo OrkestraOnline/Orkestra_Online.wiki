@@ -53,5 +53,5 @@ In order to deletea Documentation associated to a definition, you must:
 2. Select the file in the list and click
 
 ## Automated Graph and Background SnapShots
-When uploaded through the Orkestra Online Dynamo View Extension, definitions can have automatically generated snapshots of the graph and the background geometry associated to them. 
+When uploaded through the [Orkestra Online Dynamo View Extension](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Dynamo-View-Extension-:-Uploading-Definitions), definitions can have automatically generated snapshots of the graph and the background geometry associated to them. 
 When those snapshots are available, they can be visualized (if you're an admin of the Workspace containing the definition) from the Properties Pannel : 
