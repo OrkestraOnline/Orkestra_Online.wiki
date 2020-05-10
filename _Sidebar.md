@@ -7,7 +7,7 @@
   ### [Uploading Definitions](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Upload-Definitions)
   ### [Definition MetaData and Documentation](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Definition-MetaData-and-Documentation)
   ### [Versioning](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Versioning)
-  ### Analytics
+  ### [Analytics](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Analytics)
   ### Playlists
   ### Account Settings
 
