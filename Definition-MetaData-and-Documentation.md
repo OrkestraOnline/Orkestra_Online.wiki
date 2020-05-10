@@ -17,13 +17,36 @@ It is always crucial to know who updated a definition. That helps improve reliab
 
 ### Key Words
 Key Workds can be associated to a definition by it's creator/ administrator in order to reference it. Key Words allow definition sorting as well as searching.
+To edit the Key Words, you must be an administrator of the Workspace that contains the definition. All you have to do is:
+1. Right Click on the definition and click 
+2. Edit the Key Words
+3. Press
 
 ### Description
 A definition name is not always enough to understand exactlyy what a definition does. That is why Orkestra Online lets you also associate a description to a definition. That description will appear on the Properties Pannel to let the users better understand the effect/ requirements of a definition. The description also appears on the tooltip of **Online QuickAccesses**. 
+To edit the Description, you must be an administrator of the Workspace that contains the definition. All you have to do is:
+1. Right Click on the definition and click 
+2. Edit the Description
+3. Press
 
 ## Associate Documentation to a Definitions
-### Associate a Documentation file to a definitions
+Key Workds and Descriptions are great. But most of the times a picture or a video speaks a thousand words. Thats why you can also associate Documentation Files of all kinds to the definitions. They are very easilly reachable through the Properties Pannel as clickable hyperlinks. Clicking on a file in the list will download and open it:
+
+
+### Associate a Documentation File to a definition
+In order to associate a Documentation to a definition, you must:
+1. Right Click on the definition and click 
+2. Click
+3. Browse to your Documentation File and confirm
+4. The Documentation File will appear on the list with the name of the person who uploaded it and the date of the latest update.
+
 ### Updating a Documentation File
+Every Time a Documentation File is updated, the informations about the latest update date and time as well as the name of the updated are automatically updated. 
+In order to Update a Documentation File, all you have to do is upload the updated Document. It will automatically override the pre-existing version on the platform.
+
 ### Deleting a Documentation File
+In order to deletea Documentation associated to a definition, you must:
+1. Right Click on the definition and click 
+2. Select the file in the list and click
 
 ## Automated Graph and Background SnapShots
