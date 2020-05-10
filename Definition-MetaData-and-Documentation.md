@@ -39,6 +39,9 @@ In order to associate a Documentation to a definition, you must:
 2. Click
 3. Browse to your Documentation File and confirm
 4. The Documentation File will appear on the list with the name of the person who uploaded it and the date of the latest update.
+```diff
+-Note that Documentation File have a size limit of 5mb, and there is a total of 25mb of Documentation Files per definition-
+```
 
 ### Updating a Documentation File
 Every Time a Documentation File is updated, the informations about the latest update date and time as well as the name of the updated are automatically updated. 
