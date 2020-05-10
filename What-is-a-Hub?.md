@@ -47,7 +47,7 @@ You can easilly manage the users through this window:
 The Hub settings also let you sync a set of packages to be used for definitions located inside that Hub. That means that when played through the [Orkestra Online Tab of the Orkestra Revit Addin](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Online-Player-Tab), Orkestra switches the package environment automaticcaly accordingly with the those settings. 
 This lets you set the exact package versions that are required for your definitions, which makes deploying your content much easier and safer.
 
-![package settings](https://datashapes.files.wordpress.com/2020/05/synpackages.png?)
+![package settings](https://datashapes.files.wordpress.com/2020/05/packagesettings-1.png?)
 
 In order to synchronize a set of packages with your Hub, you need to : 
 1. Press the ![syncpackage](https://datashapes.files.wordpress.com/2020/05/synpackages-1.png?) button on the bottom right of the Hub settings window
