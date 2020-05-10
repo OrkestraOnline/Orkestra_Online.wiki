@@ -24,7 +24,7 @@ If you already have a folder structure that is nice and tidy and has all your co
 3. Browse and select the **folder** to be uploaded.
 ![browseDyn](https://datashapes.files.wordpress.com/2020/05/browsedynfolder.png?)
 4. The folder and it's substructure and definitions will appear as a children of the Hub in the Online Workspaces window.
-![addedDyns](https://datashapes.files.wordpress.com/2020/05/loadedfolder.png?resize=107%2C107
+![addedDyns](https://datashapes.files.wordpress.com/2020/05/loadedfolder.png?)
 
 ## Upload a local definition from the Local Tab of the Orkestra Revit Addin
 
