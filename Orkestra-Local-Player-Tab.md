@@ -1,6 +1,6 @@
 The Local Player Tab of the Orkestra Revit Addin is basically a Dynamo Player. It does not require you to log in to Orkestra or even have an internet connexion and lets you play definitions that are located on your computer or your server using your local package settings. 
 
-The Local Tab is reprented by this logo : ![local](https://datashapes.files.wordpress.com/2020/05/localicon.png?)
+The **Local Tab** is reprented by this logo : ![local](https://datashapes.files.wordpress.com/2020/05/localicon.png?)
 
 ## The Anatomy of the Local Player Tab
 
