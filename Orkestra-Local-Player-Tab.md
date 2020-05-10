@@ -6,6 +6,8 @@ The Local Tab is reprented by this logo : ![local](https://datashapes.files.word
 
 [![LocalTab](https://datashapes.files.wordpress.com/2020/05/localtabanatomy.png?)](https://datashapes.files.wordpress.com/2020/05/localtabanatomy.png?)
 
+In the **Content TreeView**, folders are represented by a "![folder](https://datashapes.files.wordpress.com/2020/05/workspace.png?) " and Dynamo definitions by a "![def](https://datashapes.files.wordpress.com/2020/05/definition.png?) ".
+
 ## Setting Local Workspaces
 The Local Player Tab of the Orkestra Revit Addin is more convenient to use that the Dynamo Player because:
 * It is a dockable pane that integrate better with Revit
