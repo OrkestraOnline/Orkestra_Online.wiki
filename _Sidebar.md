@@ -21,7 +21,7 @@
   ### PlayLists
   ### [Syncing a Package Folder](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Syncing-a-Package-Folder)
   ### [Uploading Definitions](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Upload-Definitions)
-  ### Definition MetaData and Documentation
+  ### [Definition MetaData and Documentation](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Definition-MetaData-and-Documentation)
   ### [Versionning](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Versioning)
   ### [Analytics](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Analytics)
   ### Account Settings
