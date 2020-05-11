@@ -33,7 +33,9 @@ Local QuickAccesses are push buttons that let you play a Dynamo definition right
 
 ### Adding a Local QuickAccess
 * **Through the Settings Window**
+[![localQAsettings](https://datashapes.files.wordpress.com/2020/05/addqarightsettings.gif?)](https://datashapes.files.wordpress.com/2020/05/addqarightsettings.gif?)
 * **Right Click action**
+[![localQArightClick](https://datashapes.files.wordpress.com/2020/05/addqarightclick.gif?)](https://datashapes.files.wordpress.com/2020/05/addqarightclick.gif?)
 ### Removing a Local QuickAccess
 ### Rearranging Local QuickAccesses
 ### Customizing Local QuickAccesses
