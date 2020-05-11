@@ -16,13 +16,21 @@ Here is how you can set up your local Workspaces:
 
 ### Adding a Local Workspace
 * **Through the Settings Window**
+[![addingLocalWSsettingsWindow](https://datashapes.files.wordpress.com/2020/05/addlocalworkspacesettingswindow.gif?)](https://datashapes.files.wordpress.com/2020/05/addlocalworkspacesettingswindow.gif?)
 * **Right Click action**
+[![addingLocalWSrightClick](https://datashapes.files.wordpress.com/2020/05/addlocalworkspacergichclick.gif?)](https://datashapes.files.wordpress.com/2020/05/addlocalworkspacergichclick.gif?)
 ### Removing a Local Workspace
 * **Through the Settings Window**
+[![removeLocalWSsettings](https://datashapes.files.wordpress.com/2020/05/removelocalworkspacesettings.gif?)](https://datashapes.files.wordpress.com/2020/05/removelocalworkspacesettings.gif?)
 * **Right Click action**
-### Rearranging Local Quick Accesses
+[![removeLocalWSrightClick](https://datashapes.files.wordpress.com/2020/05/removelocalworkspacerightclick.gif?)](https://datashapes.files.wordpress.com/2020/05/removelocalworkspacerightclick.gif?)
+
+### Rearranging Local Workspaces
+[![rearrangeLocalWS](https://datashapes.files.wordpress.com/2020/05/rearrangelocalws.gif?)](https://datashapes.files.wordpress.com/2020/05/rearrangelocalws.gif?)
 
 ## Setting Local QuickAccesses
+Local QuickAccesses are push buttons that let you play a Dynamo definition right from the Revit ribbon.
+
 ### Adding a Local QuickAccess
 * **Through the Settings Window**
 * **Right Click action**
