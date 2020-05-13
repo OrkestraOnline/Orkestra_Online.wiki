@@ -33,8 +33,8 @@ You can easilly manage the users through this window:
 
 ![enteruser](https://datashapes.files.wordpress.com/2020/05/enteruser.png?)
 
-A **user ** will be able to use the definitions through the Orkestra Revit Addin but won't be able to download / view / edit it or its properties. 
-An **admin ** will be able to edit all settings of the Workspace and will also be able to download and edit definitions and their properties.
+A **user** will be able to use the definitions through the Orkestra Revit Addin but won't be able to download / view / edit it or its properties. 
+An **admin** will be able to edit all settings of the Workspace and will also be able to download and edit definitions and their properties.
 
 ### Delete users from the Workspace
 1. Select the user to be deleted in the list 
