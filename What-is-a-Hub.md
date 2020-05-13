@@ -44,7 +44,7 @@ You can easilly manage the users through this window:
 
 ## Package Settings
 
-The Hub settings also let you sync a set of packages to be used for definitions located inside that Hub. That means that when played through the [Orkestra Online Tab of the Orkestra Revit Addin](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Online-Player-Tab), Orkestra switches the package environment automaticcaly accordingly with the those settings. 
+The Hub settings also let you sync a set of packages to be used for definitions located inside that Hub. That means that when played through the [Orkestra Online Tab of the Orkestra Revit Addin](https://github.com/MostafaElAyoubi/Orkestra_Online/wiki/Orkestra-Online-Player-Tab), Orkestra switches the package environment automatically accordingly with the those settings. 
 This lets you set the exact package versions that are required for your definitions, which makes deploying your content much easier and safer.
 
 ![package settings](https://datashapes.files.wordpress.com/2020/05/packagesettings-1.png?)
@@ -59,7 +59,7 @@ The content of that folder is the Dynamo package folders and must look something
 
 ![packagefoldercontent](https://datashapes.files.wordpress.com/2020/05/packages-1.png?)
 
-One the sync if finished, you can see the list of packages and their versions displayed in the Orkestra Hub Settings window:
+Once the sync if finished, you can see the list of packages and their versions displayed in the Orkestra Hub Settings window:
 
 ![packagesupdated](https://datashapes.files.wordpress.com/2020/05/packages-updated.png?)
 
